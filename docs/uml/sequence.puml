@@ -71,6 +71,7 @@ deactivate DB
 deactivate Svc
 deactivate UI
 ||16||
+destroy Op
 destroy UI
 destroy Svc
 destroy Tariff
