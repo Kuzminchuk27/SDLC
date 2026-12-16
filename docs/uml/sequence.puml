@@ -70,5 +70,10 @@ end
 deactivate DB
 deactivate Svc
 deactivate UI
-||24||
+||16||
+destroy UI
+destroy Svc
+destroy Tariff
+destroy Clk
+destroy DB
 @enduml
